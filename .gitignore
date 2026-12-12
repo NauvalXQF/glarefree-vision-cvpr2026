@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Outputs & temporary media
+*.mp4
+outputs/
+
+# Personal notes & presentation drafts (kept local only)
+LINKEDIN_AND_DEMO_GUIDE.md
+PRESENTATION_SCRIPT_EN.md
